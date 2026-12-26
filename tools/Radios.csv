@@ -1,0 +1,13 @@
+Groupe;Nom;Pays;URL
+Solo;Skyrock;FR;https://icecast.skyrock.net/s/natio_aac_128k
+Solo;NRJ;FR;https://streaming.nrjaudio.fm/oumvmk8fnozc
+France;Mouv';FR;https://icecast.radiofrance.fr/mouv-midfi.mp3
+France;FIP;FR;https://icecast.radiofrance.fr/fip-midfi.mp3
+France;France Inter;FR;https://icecast.radiofrance.fr/franceinter-midfi.mp3
+France;franceinfo;FR;https://icecast.radiofrance.fr/franceinfo-midfi.mp3
+Monde;Tipik;BE;https://radio.rtbf.be/tipik/mp3-160/me
+Monde;96.9 CKOI;CA;https://playerservices.streamtheworld.com/api/livestream-redirect/CKOIFMAAC.aac
+Monde;KEXP;US;https://kexp.streamguys1.com/kexp160.aac
+Monde;NTS 1;GB;https://stream-relay-geo.ntslive.net/stream
+Monde;NPO 3FM;NL;https://icecast.omroep.nl/3fm-bb-mp3
+Monde;Deutschlandfunk Nova;DE;https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac

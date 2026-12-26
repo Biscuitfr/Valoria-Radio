@@ -1,0 +1,3 @@
+Valoria Radio 1.0.0 (GTA6 Custom Radio 2.0.4)
+https://github.com/Biscuitfr/Valoria-Radio/tree/v1.0.0
+https://github.com/kunaiss/GTA-6-Custom-Radio-Station/tree/675ccb37bba43479c34f3f4d57345eac7204a965

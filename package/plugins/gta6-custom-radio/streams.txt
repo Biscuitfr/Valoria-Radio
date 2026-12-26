@@ -1,0 +1,13 @@
+# Valoria Radio - HTTPS
+Skyrock=https://icecast.skyrock.net/s/natio_aac_128k
+NRJ=https://streaming.nrjaudio.fm/oumvmk8fnozc
+Mouv'=https://icecast.radiofrance.fr/mouv-midfi.mp3
+FIP=https://icecast.radiofrance.fr/fip-midfi.mp3
+France Inter=https://icecast.radiofrance.fr/franceinter-midfi.mp3
+franceinfo=https://icecast.radiofrance.fr/franceinfo-midfi.mp3
+Tipik (BE)=https://radio.rtbf.be/tipik/mp3-160/me
+96.9 CKOI (CA)=https://playerservices.streamtheworld.com/api/livestream-redirect/CKOIFMAAC.aac
+KEXP (US)=https://kexp.streamguys1.com/kexp160.aac
+NTS 1 (GB)=https://stream-relay-geo.ntslive.net/stream
+NPO 3FM (NL)=https://icecast.omroep.nl/3fm-bb-mp3
+Deutschlandfunk Nova (DE)=https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac
